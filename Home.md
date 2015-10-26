@@ -1,1 +1,1 @@
-Welcome to the ttc-improver wiki!
+Welcome to the TTC Improver Wiki!<br><br>Here you can discover how the script and its features work
