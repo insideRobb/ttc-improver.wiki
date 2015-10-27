@@ -1,4 +1,4 @@
-Missing 
+Missing versions include only minor bugs fixes
 
 <strong>1.0</strong>
 <ul>
