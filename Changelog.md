@@ -137,10 +137,6 @@ Missing versions include only minor bugs fixes
 	<li>Fixed a critical bug on Firefox for Linux (thanks to @dnlsrl)</li>
 	<li>Improved code</li>
 </ul>
-<strong>1.3.7</strong>
-<ul>
-	<li>Minor bug fixes</li>
-</ul>
 <strong>1.4</strong>
 <ul>
 	<li>Restored search filters</li>
