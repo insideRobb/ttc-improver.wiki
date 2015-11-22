@@ -1,6 +1,13 @@
 
 > Missing versions include only minor bugs fixes
 
+##1.4.9##
+<ul>
+	<li>Restored project icons</li>
+	<li>Updated localizers list (bye @jakl 😞)</li>
+<li>Updated top translators list</li>
+	<li>Minor bug fixes</li>
+</ul>
 ##1.4.6##
 <ul>
 	<li>Better code</li>
