@@ -3,7 +3,7 @@
 
 ##1.5.3##
 <ul>
-	<li>New icons available (also retina-ready - thanks to [@davideroliti](https://twitter.com/davideroliti))</li>
+	<li>New icons available (also retina-ready - thanks to @davideroliti)</li>
 	<li>Updated localizers list</li>
         <li>Updated top translators list</li>
 	<li>Minor bug fixes</li>
