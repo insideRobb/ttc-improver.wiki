@@ -1,6 +1,14 @@
 
 > Missing versions include only minor bugs fixes
 
+##1.5.3##
+<ul>
+	<li>New icons available (also retina-ready - thanks to [@davideroliti](https://twitter.com/davideroliti))</li>
+	<li>Updated localizers list</li>
+        <li>Updated top translators list</li>
+	<li>Minor bug fixes</li>
+</ul>
+
 ##1.4.9##
 <ul>
 	<li>Restored project icons</li>
